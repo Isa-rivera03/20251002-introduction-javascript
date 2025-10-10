@@ -14,4 +14,5 @@ for (let i = 0; i < personas.length; i++) {
   }
 }
 
+//El propósito del ejercicio es practicar el recorrido de arreglos de objetos, el uso de condicionales y la interrupción de bucles con break para optimizar la ejecución del código.
 

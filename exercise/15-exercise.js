@@ -9,4 +9,8 @@ let coche = {
 
 console.log(coche.info());
 
+//El objetivo del ejercicio es comprender cómo organizar información dentro de objetos, cómo definir métodos y cómo usar this para referirse a los datos internos del mismo objeto en JavaScript.
+
+
+
 

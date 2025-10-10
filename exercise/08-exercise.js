@@ -5,3 +5,6 @@ for (let i = 0; i < lenguajes.length; i++) {
     console.log("¡Encontrado!");
   }
 }
+
+
+//cómo recorrer un arreglo y buscar un elemento especifico 

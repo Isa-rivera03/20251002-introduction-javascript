@@ -10,3 +10,6 @@ console.log("La multiplicación es:", multiplicacion);
 
 let redondeado = Math.round(suma);
 console.log("La suma redondeada es:", redondeado);
+
+//UTILIZAMOS EL METODO MATH.ROUND() PARA PODER REDONDEAR 
+//EL RESULTADO DE LA SUMA AL NUMERO ENTERO MAS CERCANO

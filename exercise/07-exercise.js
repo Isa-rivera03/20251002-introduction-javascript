@@ -10,3 +10,8 @@ let promedio = suma / notas.length;
 
 console.log("Las notas son:", notas);
 console.log("El promedio es:", promedio);
+
+
+//ESTE EJERCICIO UTILIZAMOS UN ARREGLO EN ESTE CASO SERIA 
+//NOTAS, LO QUE QUEREMOS OBTENER SON RESULTADO PROMEDIOS 
+//DE MANERA PROGRAMATICA 

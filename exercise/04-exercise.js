@@ -1,3 +1,7 @@
 let numero = 12; 
 
 console.log(numero % 2 === 0 ? "Par" : "Impar");
+
+//UTILIZAMOS ESTA OPERACION numero % 2 === 0  PARA PODER VERIFICAR 
+//SI EL NUMERO ES DIVIDO POR DOS, AL PONERLA EN LA GTERMIKNAL SALDRIA 
+//SI ES FALSO O VERDADERO 

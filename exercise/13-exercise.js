@@ -5,3 +5,6 @@ const resultado = numeros.map(num =>
 );
 
 console.log(resultado);
+
+
+//El propósito del ejercicio es practicar el uso del método de arreglo map() junto con el operador ternario, aplicando transformaciones condicionales de forma concisa y funcional en JavaScript.

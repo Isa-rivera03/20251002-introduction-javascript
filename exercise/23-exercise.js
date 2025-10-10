@@ -7,3 +7,6 @@ if (encontrado) {
 } else {
   console.log("No encontrado");
 }
+
+
+//El objetivo del ejercicio es aprender a buscar elementos dentro de un arreglo usando find(), y cómo usar condicionales para actuar según el resultado de la búsqueda.

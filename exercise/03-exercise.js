@@ -9,3 +9,8 @@ if (rol === "admin") {
 } else {
   console.log("Rol no válido");
 }
+
+
+//TENEMOS QUE DECLARAR ROL CON VALORES POSIBLES, EN ESTE CASO 
+//ASIGNAMOS EL VALOR DE USER POR ENDE EL RESULTADO TIENE QUE SE 
+//ACCESO LIMITADO 

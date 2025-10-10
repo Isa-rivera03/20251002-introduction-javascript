@@ -7,3 +7,5 @@ for (let i = 1; i <= 20; i++) {
 
 console.log("Suma total:", suma);
 
+//ESTE PUNTO QUEREMOS EL USO DEL FOR, LA ACUMULACION DE VALORES
+//Y EL USO DE OPERADORES ARITMETICOS 

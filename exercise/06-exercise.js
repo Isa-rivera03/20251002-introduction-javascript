@@ -6,3 +6,7 @@ while (counter >= 0) {
   }
   counter--;
 }
+
+
+//ESTE PUNTO QUEREMOS EL USO DEL BUCLE WHILE, LA ESTRUCTURA 
+//CONDICIONAL IF y el operador módulo para identificar múltiplos de un número.
